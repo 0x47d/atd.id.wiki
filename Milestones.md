@@ -3,6 +3,8 @@
 ---
 
 ### bitcoin.sh
+* v0.1-alpha
+* v0.1.1-atd.id
 ### chain.wiki
 ### code.news
 ### desantis.co
