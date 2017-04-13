@@ -6,6 +6,7 @@
 * `v0.1.1-atd.id`
 * `v0.1-alpha`
 ### chain.wiki
+* `v0.1-atd.id`
 ### code.news
 * `v0.1.1-atd.id`
 * `v0.1-alpha`
