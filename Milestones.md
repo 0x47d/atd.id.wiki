@@ -3,7 +3,8 @@
 ---
 
 ### bitcoin.sh
-
+### chain.wiki
+### code.news
 ### desantis.co
-
+### urbit.news
 ### urbit.sh
