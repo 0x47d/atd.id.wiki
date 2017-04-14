@@ -19,11 +19,11 @@
 - [`v0.7-alpha.2`](https://github.com/0x47d/atd.id/releases/tag/v0.7-alpha.2)
 - [`v0.7-alpha.1`](https://github.com/0x47d/atd.id/releases/tag/v0.7-alpha.1)
 - [`v0.7-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.7-alpha)
-- `v0.6-alpha`
-- `v0.5-alpha`
-- `v0.4-alpha`
-- `v0.3-alpha`
-- `v0.2-alpha`
-- `v0.1-alpha`
+- [`v0.6-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.6-alpha)
+- [`v0.5-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.5-alpha)
+- [`v0.4-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.4-alpha)
+- [`v0.3-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.3-alpha)
+- [`v0.2-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.2-alpha)
+- [`v0.1-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.1-alpha)
 
 ---
