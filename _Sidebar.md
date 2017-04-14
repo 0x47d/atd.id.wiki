@@ -3,6 +3,7 @@
 #### Home
 - [`bitcoinsh`](https://github.com/bitcoinsh)
 - [`codenews`](https://github.com/codenews)
+- [`xbtnews`](https://github.com/xbtnews)
 #### [Milestones](https://github.com/0x47d/atd.id/milestones?direction=asc&sort=due_date&state=open)
 #### [Projects](https://github.com/orgs/0x47d/projects?query=is%3Aopen+sort%3Aname-asc)
 #### [Repos](https://github.com/0x47d)
