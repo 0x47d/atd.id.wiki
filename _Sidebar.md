@@ -1,6 +1,7 @@
 [[[https://bitcoin.sh/logo.png|alt="bitcoin.sh"|height=210px|width=210px]]](https://47d.co)
 #### [Groups](https://github.com/orgs/0x47d/teams)
 #### Home
+- [`b17c01n`](https://github.com/b17c01n)
 - [`bitcoinsh`](https://github.com/bitcoinsh)
 - [`codenews`](https://github.com/codenews)
 - [`xbtnews`](https://github.com/xbtnews)
