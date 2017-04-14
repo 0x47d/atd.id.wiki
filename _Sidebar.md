@@ -8,6 +8,6 @@
 
 ### [`chain.wiki`](https://github.com/0x47d/chain-wiki/wiki)
 
-### [`code.news`](https://github.com/0x47d/chain-wiki/wiki)
+### [`code.news`](https://github.com/0x47d/code.news/wiki)
 
-### [`desantis.co`](https://github.com/0x47d/chain-wiki/wiki)
+### [`desantis.co`](https://github.com/0x47d/desantis.co/wiki)
