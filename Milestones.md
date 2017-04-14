@@ -17,6 +17,7 @@
 * `v0.1.1-atd.id`
 * `v0.1-alpha`
 ### urbit.sh
+* __`v0.2-atd.id`__
 * `v0.1.1-atd.id`
 * `v0.1-alpha`
 
