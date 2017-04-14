@@ -1,2 +1,2 @@
 [[[https://bitcoin.sh/logo.png|alt="bitcoin.sh"|height=210px|width=210px]]](https://47d.co)
-###[`atd.id`](https://github.com/0x47d/atd.id/wiki)
+### [`atd.id`](https://github.com/0x47d/atd.id/wiki)
