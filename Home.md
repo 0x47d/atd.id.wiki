@@ -25,5 +25,4 @@
 - [`v0.3-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.3-alpha)
 - [`v0.2-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.2-alpha)
 - [`v0.1-alpha`](https://github.com/0x47d/atd.id/releases/tag/v0.1-alpha)
-
 ---
