@@ -3,8 +3,8 @@
 ---
 ### atd.id
 - [*`v1.2-deos`*](https://github.com/0x47d/atd.id/milestone/7)
-- **`v1.1.2-atd.id.2`**
-- `v1.1.2-atd.id.1`
+- [**`v1.1.2-atd.id.2`**](https://github.com/0x47d/atd.id/milestone/3)
+- [`v1.1.2-atd.id.1`](https://github.com/0x47d/atd.id/milestone/2)
 - `v1.1.2-atd.id.0`
 - `v1.1.1-47d`
 - `v1.1-47d`
