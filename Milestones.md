@@ -8,7 +8,7 @@
 - `v1.1.2-atd.id.0`
 - [`v1.1.1-47d`](https://github.com/0x47d/atd.id/releases/tag/v1.1.1-47d)
 - [`v1.1-47d`](https://github.com/0x47d/atd.id/releases/tag/v1.1-47d)
-- `v1.0-47d`
+- [`v1.0-47d`](https://github.com/0x47d/atd.id/releases/tag/v1.0-47d)
 - `v0.8-alpha.8`
 - `v0.8-alpha.7`
 - `v0.8-alpha.6`
