@@ -5,5 +5,3 @@
 ### [`atd.id`](https://github.com/0x47d/atd.id/wiki)
 ### [`bitcoin.sh`](https://github.com/0x47d/bitcoin.sh/wiki)
 ### [`chain.wiki`](https://github.com/0x47d/bitcoin-wiki/wiki)
-
----
