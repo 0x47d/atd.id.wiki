@@ -1,6 +1,7 @@
 [[[https://bitcoin.sh/logo.png|alt="bitcoin.sh"|height=210px|width=210px]]](https://47d.co)
 #### Home
 - [`bitcoinsh`](https://github.com/bitcoinsh)
+- [`codenews`](https://github.com/codenews)
 #### [Groups](https://github.com/orgs/0x47d/teams)
 #### [Milestones](https://github.com/0x47d/atd.id/milestones?direction=asc&sort=due_date&state=open)
 #### [Projects](https://github.com/orgs/0x47d/projects?query=is%3Aopen+sort%3Aname-asc)
