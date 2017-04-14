@@ -25,11 +25,6 @@
 - `v0.3-alpha`
 - `v0.2-alpha`
 - `v0.1-alpha`
-### code.news
-- *`v0.3-atd.id`*
-- **`v0.2-atd.id`**
-- `v0.1.1-atd.id`
-- `v0.1-alpha`
 ### desantis.co
 - *`v0.3-atd.id`*
 - **`v0.2-atd.id`**
