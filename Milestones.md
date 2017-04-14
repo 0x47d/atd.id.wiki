@@ -8,6 +8,15 @@
 - `v1.1.1-47d`
 - `v1.1-47d`
 - `v1.0-47d`
+- `v0.8-alpha.8`
+- `v0.8-alpha.7`
+- `v0.8-alpha.6`
+- `v0.8-alpha.5`
+- `v0.8-alpha.4`
+- `v0.8-alpha.3`
+- `v0.8-alpha.2`
+- `v0.8-alpha.1`
+- `v0.8-alpha`
 ### bitcoin.sh
 - `v0.1.1-atd.id`
 - `v0.1-alpha`
