@@ -14,6 +14,8 @@
 * `v0.2-atd.id`
 * `v0.1-atd.id`
 ### urbit.news
+* `v0.1.1-atd.id`
+* `v0.1-alpha`
 ### urbit.sh
 
 ---
