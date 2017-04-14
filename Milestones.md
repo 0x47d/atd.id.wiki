@@ -25,6 +25,9 @@
 - `v0.6-alpha`
 - `v0.5-alpha`
 - `v0.4-alpha`
+- `v0.3-alpha`
+- `v0.2-alpha`
+- `v0.1-alpha`
 ### bitcoin.sh
 - `v0.1.1-atd.id`
 - `v0.1-alpha`
