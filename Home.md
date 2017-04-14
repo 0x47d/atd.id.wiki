@@ -1,5 +1,3 @@
----
-
 ### atd.id
 - [*`v1.2-deos`*](https://github.com/0x47d/atd.id/milestone/7)
 - [**`v1.1.2-atd.id.2`**](https://github.com/0x47d/atd.id/milestone/3)
@@ -27,5 +25,3 @@
 - `v0.3-alpha`
 - `v0.2-alpha`
 - `v0.1-alpha`
-
----
