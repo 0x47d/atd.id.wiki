@@ -1,4 +1,4 @@
-[[[https://bitcoin.sh/logo.png|alt="bitcoin.sh"|height=210px|width=210px]]](https://47d.co)
+[[[https://avatars1.githubusercontent.com/u/26886712?v=3&s=200|alt="bitcoin.sh"|height=210px|width=210px]]](https://47d.co)
 #### [Groups](https://github.com/orgs/0x47d/teams)
 #### [Milestones](https://github.com/0x47d/atd.id/milestones?direction=asc&sort=due_date&state=open)
 #### [Projects](https://github.com/orgs/0x47d/projects?query=is%3Aopen+sort%3Aname-asc)
