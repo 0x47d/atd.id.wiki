@@ -1,7 +1,13 @@
 ### [Home](https://github.com/0x47d/atd.id/wiki/)
 
 ---
-
+### atd.id
+- `v1.2`
+- `v1.1.2-atd.id.1`
+- `v1.1.2-atd.id.0`
+- `v1.1.1-47d`
+- `v1.1-47d`
+- `v1.0-47d`
 ### bitcoin.sh
 - `v0.1.1-atd.id`
 - `v0.1-alpha`
